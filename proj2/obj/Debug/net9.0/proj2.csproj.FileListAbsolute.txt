@@ -1,0 +1,14 @@
+D:\Coders\proj2\bin\Debug\net9.0\proj2.exe
+D:\Coders\proj2\bin\Debug\net9.0\proj2.deps.json
+D:\Coders\proj2\bin\Debug\net9.0\proj2.runtimeconfig.json
+D:\Coders\proj2\bin\Debug\net9.0\proj2.dll
+D:\Coders\proj2\bin\Debug\net9.0\proj2.pdb
+D:\Coders\proj2\obj\Debug\net9.0\proj2.GeneratedMSBuildEditorConfig.editorconfig
+D:\Coders\proj2\obj\Debug\net9.0\proj2.AssemblyInfoInputs.cache
+D:\Coders\proj2\obj\Debug\net9.0\proj2.AssemblyInfo.cs
+D:\Coders\proj2\obj\Debug\net9.0\proj2.csproj.CoreCompileInputs.cache
+D:\Coders\proj2\obj\Debug\net9.0\proj2.dll
+D:\Coders\proj2\obj\Debug\net9.0\refint\proj2.dll
+D:\Coders\proj2\obj\Debug\net9.0\proj2.pdb
+D:\Coders\proj2\obj\Debug\net9.0\proj2.genruntimeconfig.cache
+D:\Coders\proj2\obj\Debug\net9.0\ref\proj2.dll
